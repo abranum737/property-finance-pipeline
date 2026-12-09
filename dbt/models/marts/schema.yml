@@ -1,0 +1,48 @@
+version: 2
+models:
+  - name: dim_property
+    description: One row per house.
+    columns:
+      - name: property
+        tests: [unique, not_null]
+  - name: dim_category
+    description: Category / sub-category pairs with their profit-and-loss grouping.
+    columns:
+      - name: category_key
+        tests: [unique, not_null]
+      - name: pnl_group
+        tests: [not_null]            # fails if a new category appears that isn't in category_map.csv
+  - name: dim_date
+    columns:
+      - name: date_day
+        tests: [unique, not_null]
+  - name: fct_transactions
+    description: One row per ledger transaction.
+    columns:
+      - name: txn_id
+        tests: [unique, not_null]
+      - name: category_key
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_category')
+                field: category_key
+      - name: txn_date
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: property
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_property')
+                field: property
+              config:
+                where: "property <> 'Unassigned'"
+  - name: fct_property_monthly
+    description: Monthly totals per property and category. Filter in_noi = true for net operating income.
+    columns:
+      - name: month
+        tests: [not_null]

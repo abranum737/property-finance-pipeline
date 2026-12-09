@@ -1,0 +1,13 @@
+category,pnl_group,in_noi,in_cash_flow
+Income,Revenue,true,true
+Management Fees,Operating Expense,true,true
+Repairs & Maintenance,Operating Expense,true,true
+Utilities,Operating Expense,true,true
+Insurance,Operating Expense,true,true
+Taxes,Operating Expense,true,true
+Admin & Other,Operating Expense,true,true
+Legal & Professional,Operating Expense,true,true
+Mortgages & Loans,Debt Service,false,true
+Capital Expenses,Capital Expenditure,false,true
+Security Deposits,Liability,false,false
+Transfers,Transfer,false,false

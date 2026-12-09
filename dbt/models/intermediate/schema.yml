@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: int_ledger_assigned
+    description: Ledger rows with a property filled in from payee_property_map where the source had none.
+    columns:
+      - name: property
+        tests:
+          - not_null:
+              config:
+                severity: warn          # warns (doesn't fail) while some payees are still unmapped
+                where: "category <> 'Transfers'"

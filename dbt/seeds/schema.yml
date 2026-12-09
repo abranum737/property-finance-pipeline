@@ -1,0 +1,28 @@
+version: 2
+seeds:
+  - name: payee_property_map
+    description: Assigns a property to ledger rows the source left blank, matched on payee. Use valid_from/valid_to when a payee's spending moved between houses.
+    config:
+      column_types:
+        payee: varchar
+        property: varchar
+        valid_from: date
+        valid_to: date
+        notes: varchar
+  - name: property_attributes
+    description: Hand-maintained facts about each house. Fill in acquired_date when you have it.
+    config:
+      column_types: {acquired_date: date}
+    columns:
+      - name: property
+        tests: [unique, not_null]
+      - name: mortgage_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Active', 'Paid off']
+  - name: category_map
+    description: Groups ledger categories for profit and loss. in_noi = counts toward net operating income; in_cash_flow = counts toward cash flow.
+    columns:
+      - name: category
+        tests: [unique, not_null]

@@ -1,0 +1,23 @@
+version: 2
+models:
+  - name: stg_ledger
+    description: All property ledger transactions, 2022 onward.
+    columns:
+      - name: txn_date
+        tests: [not_null]
+      - name: amount
+        tests: [not_null]
+      - name: category
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Admin & Other', 'Capital Expenses', 'Income', 'Insurance',
+                         'Legal & Professional', 'Management Fees', 'Mortgages & Loans',
+                         'Repairs & Maintenance', 'Security Deposits', 'Taxes',
+                         'Transfers', 'Utilities']
+      - name: property
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Bellows', 'Halo', 'Homestead', 'Panther', 'Tilley']
