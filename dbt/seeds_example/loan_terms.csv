@@ -1,0 +1,4 @@
+loan_id,property,original_principal,annual_rate,term_months,first_payment_date,notes
+homestead_2021,Homestead,200717.00,0.03500,360,2021-07-01,EXAMPLE DATA: terms are made up but give the same monthly payment as the ledger
+bellows_2022,Bellows,628637.00,0.04750,360,2022-05-01,EXAMPLE DATA
+tilley_2026,Tilley,629823.00,0.06250,360,2026-03-01,EXAMPLE DATA

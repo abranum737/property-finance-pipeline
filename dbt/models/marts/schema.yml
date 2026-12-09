@@ -46,3 +46,10 @@ models:
     columns:
       - name: month
         tests: [not_null]
+  - name: fct_mortgage_payments
+    description: Actual mortgage payments split into scheduled principal, interest and escrow (payment minus principal and interest).
+    columns:
+      - name: txn_id
+        tests: [unique, not_null]
+  - name: loan_balance_check
+    description: Scheduled vs. servicer-reported principal balance for each checkpoint.

@@ -1,9 +1,23 @@
+# Python
 .venv/
+__pycache__/
+
+# dbt build output
 dbt/target/
 dbt/logs/
 dbt/dbt_packages/
 logs/
+.user.yml
+
+# Local database
 *.duckdb
 *.duckdb.wal
-.user.yml
+
+# Private data: real ledgers and real loan terms
 data/raw/
+dbt/seeds/loan_terms.csv
+dbt/seeds/loan_balance_checkpoints.csv
+dbt/seeds/loan_extra_principal.csv
+
+# macOS
+.DS_Store

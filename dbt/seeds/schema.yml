@@ -26,3 +26,20 @@ seeds:
     columns:
       - name: category
         tests: [unique, not_null]
+  - name: loan_terms
+    description: One row per mortgage. Fixed-rate terms used to build the amortization schedule.
+    config:
+      column_types: {original_principal: "decimal(12,2)", annual_rate: double, term_months: integer, first_payment_date: date}
+    columns:
+      - name: loan_id
+        tests: [unique, not_null]
+      - name: property
+        tests: [not_null]
+  - name: loan_balance_checkpoints
+    description: Principal balances read from servicer statements, used to check the schedule against reality.
+    config:
+      column_types: {as_of_date: date, principal_balance: "decimal(12,2)"}
+  - name: loan_extra_principal
+    description: Extra principal paid on top of the scheduled payment, by date. Keeps it from being counted as escrow.
+    config:
+      column_types: {payment_date: date, amount: "decimal(12,2)"}

@@ -21,6 +21,9 @@ flowchart LR
     D --> F[dim_category]
     D --> G[dim_date]
     D --> H[fct_transactions]
+    S4[(seeds:<br/>loan terms)] --> K[int_amortization_schedule]
+    H --> L[fct_mortgage_payments]
+    K --> L
     S2[(seed:<br/>property_attributes)] --> E
     S3[(seed:<br/>category_map)] --> F
     H --> I[fct_property_monthly]
@@ -81,9 +84,13 @@ erDiagram
 
 **Gaps are estimated and labeled, not hidden.** Early ledgers were missing rent detail and some months of mortgage payments. Estimated rows are reconstructed from known payouts (gross rent = payout ÷ 0.9 at a 10% management fee) and known payment amounts. They are marked `Details = 'Estimated'` and surface as `is_estimated` in the fact table and `estimated_count` in the monthly rollup, so every chart can show how much of a number is reconstructed.
 
-**Tests guard the assumptions.** 24 dbt tests cover uniqueness and not-null keys, relationships from the fact table to every dimension, and accepted values for categories, properties and mortgage status. A `not_null` test on the pnl_group fails if a new ledger category appears that isn't mapped yet. A warn-level test flags rows still missing a property.
+**Tests guard the assumptions.** dbt tests cover uniqueness and not-null keys, relationships from the fact table to every dimension, and accepted values for categories, properties and mortgage status. A `not_null` test on the pnl_group fails if a new ledger category appears that isn't mapped yet. A warn-level test flags rows still missing a property.
+
+**Mortgages are split into principal, interest and escrow.** A recursive amortization schedule (`int_amortization_schedule`) applies any extra principal payments, so each later month's interest drops too. `fct_mortgage_payments` matches every ledger payment to its due date (a payment made a few days early counts toward the next bill) and treats whatever exceeds scheduled principal and interest as escrow. `loan_balance_check` compares the schedule to balances from servicer statements; with extra payments recorded, it reconciles to within a cent.
 
 ## Data and privacy
+
+Real loan terms are git-ignored; `dbt/seeds_example/` holds made-up loans that produce the same monthly payments, so the amortization models run end to end.
 
 The sample data is **de-identified**: tenant and vendor names, street addresses, account numbers and policy labels are replaced, property tax amounts are perturbed by ±3–6%, and rooms are relabeled Room 1/2/3. Only house-related transactions are included. Real ledgers belong in `data/raw/`, which is git-ignored.
 
@@ -98,6 +105,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install dbt-duckdb pandas openpyxl
 
 python scripts/ingest.py          # Excel ledgers → data/sample/csv/ledger_all.csv
+cp dbt/seeds_example/loan_*.csv dbt/seeds/   # example loan terms (real ones are private)
 cd dbt
 dbt build --profiles-dir .        # seeds, models and tests
 dbt docs generate --profiles-dir . && dbt docs serve --profiles-dir .   # browse the lineage graph
@@ -125,11 +133,11 @@ property-finance-pipeline/
     │   ├── staging/
     │   ├── intermediate/
     │   └── marts/
-    └── seeds/          # payee map, category map, property attributes
+    ├── seeds/          # payee map, category map, property attributes, loan terms (private)
+    └── seeds_example/  # made-up loan terms for anyone cloning the repo
 ```
 
 ## Next steps
 
-- Amortization model to split mortgage payments into principal and interest
 - Export script to refresh the Tableau data source from the marts
 - Orchestrate ingest + build with Airflow or a GitHub Action
