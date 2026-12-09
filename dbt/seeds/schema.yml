@@ -22,7 +22,7 @@ seeds:
               arguments:
                 values: ['Active', 'Paid off']
   - name: category_map
-    description: Groups ledger categories for profit and loss. in_noi = counts toward net operating income; in_cash_flow = counts toward cash flow.
+    description: Groups categories for profit and loss. in_noi = net operating income (revenue minus operating expenses); in_net_income = profit (NOI minus mortgage interest); in_cash_flow = cash in minus cash out, including principal and capital expenses. The three mortgage-split categories come from fct_pnl_lines, not the ledger.
     columns:
       - name: category
         tests: [unique, not_null]

@@ -26,8 +26,11 @@ flowchart LR
     K --> L
     S2[(seed:<br/>property_attributes)] --> E
     S3[(seed:<br/>category_map)] --> F
-    H --> I[fct_property_monthly]
-    I --> J[Tableau dashboard]
+    L --> P[fct_pnl_lines]
+    H --> P
+    P --> I[fct_property_monthly]
+    I --> Q[fct_property_annual]
+    Q --> J[Tableau dashboard]
 ```
 
 | Layer | What happens | Materialized as |
@@ -72,7 +75,7 @@ erDiagram
     }
 ```
 
-`fct_property_monthly` rolls transactions up to property × month × category, carrying the NOI and cash-flow flags so the dashboard can filter instead of re-implementing the logic.
+`fct_pnl_lines` is every ledger line with each mortgage payment replaced by its principal, interest and escrow parts. `fct_property_monthly` rolls those up to property × month × category, carrying the NOI, net-income and cash-flow flags so the dashboard can filter instead of re-implementing the logic. `fct_property_annual` is the investor view: revenue, operating expenses, NOI, mortgage interest, net income, principal paydown, capital expenses and cash flow per house per year.
 
 ## Design decisions
 
@@ -87,6 +90,16 @@ erDiagram
 **Tests guard the assumptions.** dbt tests cover uniqueness and not-null keys, relationships from the fact table to every dimension, and accepted values for categories, properties and mortgage status. A `not_null` test on the pnl_group fails if a new ledger category appears that isn't mapped yet. A warn-level test flags rows still missing a property.
 
 **Mortgages are split into principal, interest and escrow.** A recursive amortization schedule (`int_amortization_schedule`) applies any extra principal payments, so each later month's interest drops too. `fct_mortgage_payments` matches every ledger payment to its due date (a payment made a few days early counts toward the next bill) and treats whatever exceeds scheduled principal and interest as escrow. `loan_balance_check` compares the schedule to balances from servicer statements; with extra payments recorded, it reconciles to within a cent.
+
+**Three different bottom lines.** A mortgage payment isn't one kind of cost. Interest is an expense, principal is equity the owner keeps, and escrow pays property taxes and insurance. `category_map` flags each category for three measures:
+
+| Measure | Formula |
+|---|---|
+| NOI | revenue − operating expenses (escrowed taxes and insurance included) |
+| Net income | NOI − mortgage interest |
+| Cash flow | net income − principal − capital expenses |
+
+A house can lose cash every month while still building equity and turning a profit; separating the three makes that visible. Two singular tests check that the split parts add back to each original payment and that splitting doesn't change any property's total.
 
 ## Data and privacy
 

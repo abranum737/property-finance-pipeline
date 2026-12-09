@@ -1,13 +1,16 @@
-category,pnl_group,in_noi,in_cash_flow
-Income,Revenue,true,true
-Management Fees,Operating Expense,true,true
-Repairs & Maintenance,Operating Expense,true,true
-Utilities,Operating Expense,true,true
-Insurance,Operating Expense,true,true
-Taxes,Operating Expense,true,true
-Admin & Other,Operating Expense,true,true
-Legal & Professional,Operating Expense,true,true
-Mortgages & Loans,Debt Service,false,true
-Capital Expenses,Capital Expenditure,false,true
-Security Deposits,Liability,false,false
-Transfers,Transfer,false,false
+category,pnl_group,in_noi,in_net_income,in_cash_flow
+Income,Revenue,true,true,true
+Management Fees,Operating Expense,true,true,true
+Repairs & Maintenance,Operating Expense,true,true,true
+Utilities,Operating Expense,true,true,true
+Insurance,Operating Expense,true,true,true
+Taxes,Operating Expense,true,true,true
+Admin & Other,Operating Expense,true,true,true
+Legal & Professional,Operating Expense,true,true,true
+Escrow (Taxes & Insurance),Operating Expense,true,true,true
+Mortgage Interest,Interest Expense,false,true,true
+Mortgage Principal,Principal Paydown,false,false,true
+Mortgages & Loans,Debt Service,false,true,true
+Capital Expenses,Capital Expenditure,false,false,true
+Security Deposits,Liability,false,false,false
+Transfers,Transfer,false,false,false

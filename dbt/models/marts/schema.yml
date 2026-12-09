@@ -41,10 +41,20 @@ models:
                 field: property
               config:
                 where: "property <> 'Unassigned'"
+  - name: fct_pnl_lines
+    description: Every ledger line, with mortgage payments replaced by their principal, interest and escrow parts.
+    columns:
+      - name: line_id
+        tests: [unique, not_null]
   - name: fct_property_monthly
-    description: Monthly totals per property and category. Filter in_noi = true for net operating income.
+    description: Monthly totals per property and category. Filter in_noi for NOI, in_net_income for profit, in_cash_flow for cash flow.
     columns:
       - name: month
+        tests: [not_null]
+  - name: fct_property_annual
+    description: Yearly NOI, mortgage interest, net income, principal paydown, capital expenses and cash flow per property.
+    columns:
+      - name: property
         tests: [not_null]
   - name: fct_mortgage_payments
     description: Actual mortgage payments split into scheduled principal, interest and escrow (payment minus principal and interest).
