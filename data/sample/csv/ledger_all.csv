@@ -1051,6 +1051,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 10/01/2025,USAA,,,Insurance,Rental Dwelling,-95.95,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 10/01/2025,USAA,,,Insurance,Rental Dwelling,-89.88,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 09/19/2025,Owner,Owner payment for 09/2025,,Income,Owner Distribution,1000,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+09/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 09/11/2025,Tenant Household B,Miscellaneous Expense - HOA Fine,,Income,Other Income,1000,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 09/08/2025,Owner,Owner payment for 09/2025,,Income,Owner Distribution,2083.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 09/08/2025,Owner,Owner payment for 09/2025,,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1067,6 +1068,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 09/01/2025,Tenant Household B,Rent Income - Prepayment applied automatically,,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 09/01/2025,USAA,,,Insurance,Rental Dwelling,-95.95,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 09/01/2025,USAA,,,Insurance,Rental Dwelling,-89.88,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+08/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 08/07/2025,Owner,Owner payment for 08/2025,,Income,Owner Distribution,2083.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 08/07/2025,Owner,Owner payment for 08/2025,,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 08/07/2025,Owner,Owner payment for 08/2025,,Income,Owner Distribution,1471.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1082,6 +1084,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 08/01/2025,Tenant Household B,Rent Income - Prepayment applied automatically,,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 08/01/2025,USAA,,,Insurance,Rental Dwelling,-95.95,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 08/01/2025,USAA,,,Insurance,Rental Dwelling,-89.88,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+07/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 07/07/2025,Owner,Estimated owner payment for 07/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 07/07/2025,Owner,Estimated owner payment for 07/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 07/07/2025,Owner,Estimated owner payment for 07/2025,Estimated,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1095,6 +1098,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 07/01/2025,Tenant C,Estimated rent - July 2025 (gross incl. any pet rent),Estimated,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 07/01/2025,Tenant Household B,Estimated rent - July 2025 (gross incl. any pet rent),Estimated,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 07/01/2025,Tenant Household A,Estimated rent - July 2025 (gross incl. any pet rent),Estimated,Income,Rents,2295,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+06/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 06/07/2025,Owner,Estimated owner payment for 06/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 06/07/2025,Owner,Estimated owner payment for 06/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 06/07/2025,Owner,Estimated owner payment for 06/2025,Estimated,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1108,6 +1112,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 06/01/2025,Tenant C,Estimated rent - June 2025 (gross incl. any pet rent),Estimated,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 06/01/2025,Tenant Household B,Estimated rent - June 2025 (gross incl. any pet rent),Estimated,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 06/01/2025,Tenant Household A,Estimated rent - June 2025 (gross incl. any pet rent),Estimated,Income,Rents,2295,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+05/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 05/07/2025,Owner,Estimated owner payment for 05/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 05/07/2025,Owner,Estimated owner payment for 05/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 05/07/2025,Owner,Estimated owner payment for 05/2025,Estimated,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1121,6 +1126,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 05/01/2025,Tenant C,Estimated rent - May 2025 (gross incl. any pet rent),Estimated,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 05/01/2025,Tenant Household B,Estimated rent - May 2025 (gross incl. any pet rent),Estimated,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 05/01/2025,Tenant Household A,Estimated rent - May 2025 (gross incl. any pet rent),Estimated,Income,Rents,2295,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+04/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 04/07/2025,Owner,Estimated owner payment for 04/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 04/07/2025,Owner,Estimated owner payment for 04/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 04/07/2025,Owner,Estimated owner payment for 04/2025,Estimated,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1134,6 +1140,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 04/01/2025,Tenant C,Estimated rent - April 2025 (gross incl. any pet rent),Estimated,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 04/01/2025,Tenant Household B,Estimated rent - April 2025 (gross incl. any pet rent),Estimated,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 04/01/2025,Tenant Household A,Estimated rent - April 2025 (gross incl. any pet rent),Estimated,Income,Rents,2295,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+03/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 03/07/2025,Owner,Estimated owner payment for 03/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 03/07/2025,Owner,Estimated owner payment for 03/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 03/07/2025,Owner,Estimated owner payment for 03/2025,Estimated,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1147,6 +1154,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 03/01/2025,Tenant C,Estimated rent - March 2025 (gross incl. any pet rent),Estimated,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 03/01/2025,Tenant Household B,Estimated rent - March 2025 (gross incl. any pet rent),Estimated,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 03/01/2025,Tenant Household A,Estimated rent - March 2025 (gross incl. any pet rent),Estimated,Income,Rents,2295,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+02/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 02/07/2025,Owner,Estimated owner payment for 02/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 02/07/2025,Owner,Estimated owner payment for 02/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 02/07/2025,Owner,Estimated owner payment for 02/2025,Estimated,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1162,6 +1170,8 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 02/01/2025,Tenant Household A,Estimated rent - February 2025 (gross incl. any pet rent),Estimated,Income,Rents,2295,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 01/30/2025,Property tax,,,Taxes,Property Taxes,-5885.4,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 01/30/2025,Property tax,,,Taxes,Property Taxes,-5543.31,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+01/18/2025,Travis County Tax,Property Tax,,Taxes,Property Taxes,-11945.15,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
+01/16/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 01/07/2025,Owner,Estimated owner payment for 01/2025,Estimated,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 01/07/2025,Owner,Estimated owner payment for 01/2025,Estimated,Income,Owner Distribution,1435.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 01/07/2025,Owner,Estimated owner payment for 01/2025,Estimated,Income,Owner Distribution,2020.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
@@ -1176,8 +1186,8 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 01/01/2025,Tenant C,Estimated rent - January 2025 (gross incl. any pet rent),Estimated,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 01/01/2025,Tenant Household B,Estimated rent - January 2025 (gross incl. any pet rent),Estimated,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20250101-20251231_deidentified.xlsx
 11/25/2026,Manuel & Sons A/C,Oven repair,AppFolio,Repairs & Maintenance,,-378,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-11/24/2026,City of Austin,,Payment to City of Austin,Utilities,,-286.49,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-11/19/2026,ONE Gas,,Payment to ONE Gas,Utilities,,-27.18,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+11/24/2026,City of Austin,,Payment to City of Austin,Utilities,,-286.49,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+11/19/2026,ONE Gas,,Payment to ONE Gas,Utilities,,-27.18,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/19/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,157.87,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/17/2026,USAA,"Monthly share of $1,066.89/yr policy",Payment to USAA Property And Casualty Insurance,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/17/2026,USAA,Monthly share of $879.35/yr policy,Payment to USAA Property And Casualty Insurance,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1186,14 +1196,14 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 11/16/2026,Pedernales Electric,,Payment to Pedernales Electric,Utilities,,-308.99,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/16/2026,Roommate H,Bellows tenant (Zelle to Partner),Zelle Payment From Roommate H ####,Income,Rents,1200,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/13/2026,Amazon,Amazon: Felt Furniture Sliders for Hardwood Floors X-,AMAZON MKTPL*Y####SN3  Amzn.com/billWA,Repairs & Maintenance,,-16.23,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-11/12/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-119.75,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+11/12/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-119.75,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/12/2026,Truist Mortgage,,Truist Mortg Blk Mtgpmt,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/12/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/12/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/12/2026,Servicemac,,Servicemac LLC Payment Web ID: Servicemac,Mortgages & Loans,,-4924.76,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/11/2026,Home Depot,New Refrigerator,AppFolio,Repairs & Maintenance,,-1642.13,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/11/2026,Manuel & Sons A/C,Blower motor,AppFolio,Repairs & Maintenance,,-445,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-11/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+11/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/10/2026,Owner,Owner contribution from you,AppFolio,Income,Owner Contribution,-1800,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/07/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-58.5,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/06/2026,HOA – Tilley,,HOA dues,Admin & Other,HOA Dues,-339.5,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1213,8 +1223,8 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 11/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/29/2026,HOA – Halo,,HOA dues,Admin & Other,HOA Dues,-139.65,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-10/26/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-332.2,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-10/21/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-30.38,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+10/26/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-332.2,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+10/21/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-30.38,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-426.58,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/16/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/16/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1225,7 +1235,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 10/14/2026,Roommate H,Paid back to Bellows tenant,Zelle Payment To Roommate H ####,Income,Rents,-140,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/13/2026,City of Austin,,City of Austin T Payments #### Web ID: ####,Utilities,,-454.61,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/13/2026,Google Fiber,,GFiber Mountain View CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-10/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+10/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/09/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-56.03,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/07/2026,HOA – Tilley,,HOA dues,Admin & Other,HOA Dues,-339.5,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/06/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1246,10 +1256,10 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 10/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/29/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-09/28/2026,Lowe's,,WILDFLOWER CENTER WILDFLOWER.OR TX,Repairs & Maintenance,,-10,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-09/25/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-09/22/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-28.59,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-09/22/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-325.66,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/28/2026,Lowe's,,WILDFLOWER CENTER WILDFLOWER.OR TX,Repairs & Maintenance,,-10,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/25/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/22/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-28.59,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/22/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-325.66,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-332.62,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/16/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/16/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1259,8 +1269,9 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 09/14/2026,Google Fiber,,Paid To - Gfiber Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/14/2026,Roommate H,Bellows tenant (Zelle to Partner),Zelle Payment From Roommate H ####,Income,Rents,1200,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/13/2026,Google Fiber,,GFiber Mountain View CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/12/2026,Estate Sale,,SQ *JEFF?S ESTATE SALE AUSTIN TX,Repairs & Maintenance,,-194.85,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/11/2026,Servicemac,,Servicemac LLC Payment Web ID: Servicemac,Mortgages & Loans,,-5224.76,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-09/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/10/2026,HOA – Tilley,,HOA dues,Admin & Other,HOA Dues,-339.5,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/10/2026,Roommate H,Paid back to Bellows tenant,Zelle Payment To Roommate H ####,Income,Rents,-28.13,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/08/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1180.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1275,17 +1286,18 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 09/02/2026,HOA – Tilley,Special assessment (5500),HOA dues,Admin & Other,HOA Dues,-302.16,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/02/2026,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/02/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-49.51,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-09/01/2026,Tehvac Services LLC,,Zelle DB Tehvac Services LLC.,Repairs & Maintenance,,-380,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+09/01/2026,Tehvac Services LLC,,Zelle DB Tehvac Services LLC.,Repairs & Maintenance,,-380,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/01/2026,Tenant (Halo),Rent,AppFolio,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/01/2026,Tenant (Homestead),Pet rent,AppFolio,Income,Pet Fees,40,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/01/2026,Tenant (Homestead),Rent,AppFolio,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 09/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/26/2026,Tehvac Services LLC,,Zelle DB Tehvac Services LLC.,Repairs & Maintenance,,-350,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/25/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-311.95,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/21/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-28.73,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/26/2026,Tehvac Services LLC,,Zelle DB Tehvac Services LLC.,Repairs & Maintenance,,-350,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/25/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-311.95,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/23/2026,Batteries Plus,,BATTERIES PLUS #####  AUSITN  TX,Repairs & Maintenance,,-12.97,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/21/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-28.73,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/20/2026,Roommate H,Paid back to Bellows tenant,Zelle Payment To Roommate H ####,Income,Rents,-60,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/19/2026,Tehvac Services LLC,,Zelle DB Tehvac Services LLC.,Repairs & Maintenance,,-59,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/19/2026,Tehvac Services LLC,,Zelle DB Tehvac Services LLC.,Repairs & Maintenance,,-59,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/18/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/18/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/18/2026,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1297,12 +1309,12 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 08/13/2026,Google Fiber,,GFiber Mountain View CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/10/2026,Partner,"Venmo: ""Cleanning"" $500 from Partner (reimbursement) + $1.26 Venmo balance",Deposit - ACH Paid From Venmo Cashout 01Afd5,Transfers,Reimbursement,501.26,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/10/2026,Person 7,"Venmo: ""Bellows"" to Person 7",Paid To - Venmo Payment Chk ####,Repairs & Maintenance,,-500,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/10/2026,Roommate I,Bellows tenant (Zelle to Partner),Zelle Payment From Roommate I ####,Income,Rents,330,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/10/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-50.33,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/07/2026,Servicemac,,Servicemac LLC Payment Web ID: Servicemac,Mortgages & Loans,,-4924.76,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/07/2026,Venmo payment,,Venmo Payment #### Web ID: ####,Repairs & Maintenance,,-55,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/06/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/07/2026,Venmo payment,,Venmo Payment #### Web ID: ####,Repairs & Maintenance,,-55,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/06/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/06/2026,HOA – Tilley,,HOA dues,Admin & Other,HOA Dues,-339.5,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/06/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/06/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1146.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1313,7 +1325,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 08/05/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-163.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/05/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-229.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/04/2026,HOA – Bellows,,HOA dues,Admin & Other,HOA Dues,-49.5,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-08/03/2026,Tower Property Management,,Deposit - ACH Paid From Tower Property M Sigonfile 01Afd9,Transfers,Management Deposit,500,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+08/03/2026,Tower Property Management,,Deposit - ACH Paid From Tower Property M Sigonfile 01Afd9,Transfers,Management Deposit,500,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/03/2026,Rocket Mortgage,,Paid To - Rocket Mortgage Loan Chk ####,Mortgages & Loans,,-1176.9,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/03/2026,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/01/2026,Tenant (Halo),Rent,AppFolio,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1322,26 +1334,26 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 08/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 08/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/29/2026,HOA – Halo,,HOA dues,Admin & Other,HOA Dues,-139.65,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/28/2026,HOA – unassigned,,HOA dues,Admin & Other,HOA Dues,-1.99,,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/28/2026,HOA – unassigned,,HOA dues,Admin & Other,HOA Dues,-1.99,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/28/2026,Good 4 You Appliances,Dishwasher Repair,AppFolio,Repairs & Maintenance,,-235,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/27/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-300.3,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/27/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-8.63,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/27/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-300.3,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/27/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-8.63,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/24/2026,Good 4 You Appliances,Dishwasher Diagnostic,AppFolio,Repairs & Maintenance,,-90,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/23/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-30.38,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/23/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-30.38,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/20/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/20/2026,City of Austin,,City of Austin T Payments #### Web ID: ####,Utilities,,-339.2,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/19/2026,Contractor 2,Tile Repair,AppFolio,Repairs & Maintenance,,-200,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/17/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-20.83,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/17/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-20.83,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/17/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-43.63,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-180.76,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/16/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/16/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/16/2026,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/16/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/16/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/16/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/14/2026,Google Fiber,,Paid To - Gfiber Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/13/2026,Google Fiber,,GFiber Mountain View CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/10/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-64.63,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/08/2026,HOA – Tilley,,HOA dues,Admin & Other,HOA Dues,-339.5,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/07/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/07/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1471.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1350,28 +1362,28 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 07/06/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-169.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/06/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-163.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/06/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-229.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/05/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-30.26,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/05/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-30.26,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/03/2026,Rocket Mortgage,,Paid To - Rocket Mortgage Loan Chk ####,Mortgages & Loans,,-1176.9,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/03/2026,HOA – Bellows,,HOA dues,Admin & Other,HOA Dues,-49.5,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/02/2026,HOA – Homestead,,HOA dues,Admin & Other,HOA Dues,-191.25,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/02/2026,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-07/02/2026,The Home Depot,,THE HOME DEPOT #####  800-466-#### TX,Repairs & Maintenance,,-30.72,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+07/02/2026,The Home Depot,,THE HOME DEPOT #####  800-466-#### TX,Repairs & Maintenance,,-30.72,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/02/2026,Blueline Heating & Air,Replace HVAC Capacitor,AppFolio,Repairs & Maintenance,,-249,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/01/2026,Tenant (Halo),Rent,AppFolio,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/01/2026,Tenant (Homestead),Pet rent,AppFolio,Income,Pet Fees,40,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/01/2026,Tenant (Homestead),Rent,AppFolio,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 07/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/26/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-318.54,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/26/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/23/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-26.55,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/22/2026,Tower Property Management,,Paid To - Tower Property M Web Pmts Chk ####,Transfers,Management Deposit,-500,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/26/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-318.54,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/26/2026,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/23/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-26.55,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/22/2026,Tower Property Management,,Paid To - Tower Property M Web Pmts Chk ####,Transfers,Management Deposit,-500,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/20/2026,Blueline Heating & Air,AC Repair,AppFolio,Repairs & Maintenance,,-749,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-131.53,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/16/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/16/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/16/2026,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/15/2026,Google Fiber,,Paid To - Google Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/15/2026,Google Fiber,,Paid To - Google Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/15/2026,Blueline Heating & Air,Spring HVAC Tune-Up,AppFolio,Repairs & Maintenance,,-79,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/13/2026,Google Fiber,,GOOGLE *FIBER GvQzN5 g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/09/2026,Amazon,"Amazon: BATODA Set of 2 17"" Acacia Wood Floating Shel",AMAZON MKTPL*9T####A83  Amzn.com/billWA,Repairs & Maintenance,,-36.79,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1381,7 +1393,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 06/05/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,746.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/05/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1392.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/05/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/04/2026,The Home Depot,,THE HOME DEPOT #####  800-654-#### TX,Repairs & Maintenance,,-26.5,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/04/2026,The Home Depot,,THE HOME DEPOT #####  800-654-#### TX,Repairs & Maintenance,,-26.5,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/04/2026,Owner,Owner contribution from you,AppFolio,Income,Owner Contribution,-249,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/04/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-169.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/04/2026,Select Property Management Group LLC,Management fee,AppFolio,Management Fees,Property Management,-163.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1389,21 +1401,21 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 06/03/2026,Rocket Mortgage,,Paid To - Rocket Mortgage Loan Chk ####,Mortgages & Loans,,-1176.9,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/03/2026,HOA – Bellows,,HOA dues,Admin & Other,HOA Dues,-49.5,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/02/2026,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/02/2026,Tractor Supply Company,,TRACTOR SUPPLY CO #####  615-440-#### TN,Repairs & Maintenance,,-357.2,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-06/01/2026,The Home Depot,,THE HOME DEPOT #####  800-654-#### TX,Repairs & Maintenance,,-0.8,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/02/2026,Tractor Supply Company,,TRACTOR SUPPLY CO #####  615-440-#### TN,Repairs & Maintenance,,-357.2,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+06/01/2026,The Home Depot,,THE HOME DEPOT #####  800-654-#### TX,Repairs & Maintenance,,-0.8,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/01/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/01/2026,Tenant (Halo),Rent,AppFolio,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/01/2026,Tenant (Homestead),Pet rent,AppFolio,Income,Pet Fees,40,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/01/2026,Tenant (Homestead),Rent,AppFolio,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 06/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-05/27/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-313.53,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+05/27/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-313.53,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/26/2026,Amazon,Amazon: Remover for Ebbe PRO Drain Covers - (Threaded,AMAZON MKTPL*M00GW3TE3  Amzn.com/billWA,Repairs & Maintenance,,-12.23,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/26/2026,City of Austin,,City of Austin T Payments #### Web ID: ####,Utilities,,-340.42,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/26/2026,Blueline Heating & Air,Spring HVAC Tune-Up,AppFolio,Repairs & Maintenance,,-79,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/26/2026,Blueline Heating & Air,Spring HVAC Tune-Up,AppFolio,Repairs & Maintenance,,-79,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/24/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-44.79,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-05/22/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-34.55,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+05/22/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-34.55,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/19/2026,Honest Construction & Design,"New floor, Bellows house",Zelle DB Honest Construction&amp; Design L .,Repairs & Maintenance,,-455,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/18/2026,Honest Construction & Design,"New floor, Bellows house",Zelle DB Honest Construction&amp; Design L .,Repairs & Maintenance,,-487,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/18/2026,Honest Construction & Design,"New floor, Bellows house",Zelle DB Honest Construction&amp; Design L .,Repairs & Maintenance,,-2000,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1413,10 +1425,10 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 05/18/2026,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/17/2026,Amazon,"Amazon: WILLED Motion Sensor Night Light, Rechargeabl",AMAZON MKTPL*BF5BS01U0  Amzn.com/billWA,Repairs & Maintenance,,-32.45,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/15/2026,Amazon,Amazon: Amoowis Heavy Duty Power Tool Organizer for W,AMAZON MKTPL*Q19UC7MK3  Amzn.com/billWA,Repairs & Maintenance,,-37.88,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-05/13/2026,Google Fiber,,Paid To - Google Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+05/13/2026,Google Fiber,,Paid To - Google Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/13/2026,Google Fiber,,GOOGLE *FIBER 7KN7wB g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/11/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-49.7,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-05/10/2026,The Home Depot,,THE HOME DEPOT #####  SUNSET VALLEYTX,Repairs & Maintenance,,-1047.24,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+05/10/2026,The Home Depot,,THE HOME DEPOT #####  SUNSET VALLEYTX,Repairs & Maintenance,,-1047.24,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/07/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1525.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/07/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1285.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 05/07/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1436,17 +1448,17 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 05/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/30/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/28/2026,HOA – Panther,,HOA dues,Admin & Other,HOA Dues,-76.99,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/27/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-330.27,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/27/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-330.27,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/27/2026,Amazon,"Amazon: Red Devil 0645 Concrete Repair Patch, Cement ",Amazon.com*BS4TJ74Y0  Amzn.com/billWA,Repairs & Maintenance,,-8.6,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/23/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-45.32,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/20/2026,Good 4 You Appliances,Washer Drain Unclog,AppFolio,Repairs & Maintenance,,-150,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/17/2026,Cothron's Security,,Cothrons Security Prof  Austin  TX,Repairs & Maintenance,,-13.48,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/23/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-45.32,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/20/2026,Good 4 You Appliances,Washer Drain Unclog,AppFolio,Repairs & Maintenance,,-150,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/17/2026,Cothron's Security,,Cothrons Security Prof  Austin  TX,Repairs & Maintenance,,-13.48,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-107.58,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/16/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/16/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/16/2026,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/16/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-46.13,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/13/2026,Google Fiber,,Paid To - Google Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/16/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-46.13,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/13/2026,Google Fiber,,Paid To - Google Purchase Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/13/2026,City of Austin,,City of Austin T Payments #### Web ID: ####,Utilities,,-163.39,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/13/2026,Google Fiber,,GOOGLE *FIBER QzHZD3 g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/10/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1462,28 +1474,28 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 04/03/2026,Rocket Mortgage,,Paid To - Rocket Mortgage Loan Chk ####,Mortgages & Loans,,-1176.9,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/03/2026,Amazon,"Amazon: SimpliSafe 11 Piece Wireless Home Security Sy; SimpliSafe Outdoor Security Camera Series 2, ",Amazon.com*BG6Y027E1  Amzn.com/billWA,Repairs & Maintenance,,-463.18,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/03/2026,HOA – Bellows,,HOA dues,Admin & Other,HOA Dues,-49.5,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/03/2026,The Home Depot,,THE HOME DEPOT ##### AUSTIN TX,Repairs & Maintenance,,-10.8,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/03/2026,The Home Depot,,THE HOME DEPOT ##### AUSTIN TX,Repairs & Maintenance,,-10.8,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/02/2026,HOA – Halo,,HOA dues,Admin & Other,HOA Dues,-139.65,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/02/2026,HOA – Homestead,,HOA dues,Admin & Other,HOA Dues,-191.25,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/02/2026,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-04/02/2026,The Home Depot,,THE HOME DEPOT #### AUSTIN TX,Repairs & Maintenance,,-15.11,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+04/02/2026,The Home Depot,,THE HOME DEPOT #### AUSTIN TX,Repairs & Maintenance,,-15.11,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/01/2026,Tenant (Halo),Rent,AppFolio,Income,Rents,1695,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/01/2026,Tenant (Homestead),Rent,AppFolio,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 04/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/31/2026,Servicemac,,Servicemac Pmt Mtge Paymt #### Web ID: ####,Mortgages & Loans,,-4924.76,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/27/2026,Amazon,"Amazon: BONCART Wood Filler,Wood Putty,Wood Filler Pa",AMAZON MKTPL*B594P2XY0  Amzn.com/billWA,Repairs & Maintenance,,-11.95,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/25/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-40.87,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/24/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-274.13,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/25/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-40.87,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/24/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-274.13,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/23/2026,Lawn care,lawn for Bellows,Venmo Payment #### Web ID: ####,Repairs & Maintenance,Gardening & Landscaping,-55,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/22/2026,The Home Depot,,THE HOME DEPOT AUSTIN TX,Repairs & Maintenance,,-48.69,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/18/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-32.45,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/22/2026,The Home Depot,,THE HOME DEPOT AUSTIN TX,Repairs & Maintenance,,-48.69,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/18/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-32.45,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/17/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/17/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/17/2026,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/17/2026,Amazon,Amazon: Alex Tech 25ft - 1/8 inch Cord Protector Wire,AMAZON MKTPL*BP7W52WF0  Amzn.com/billWA,Repairs & Maintenance,,-16.23,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-106.23,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/13/2026,Google Fiber,,Paid To - Google Services Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/13/2026,Google Fiber,,Paid To - Google Services Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/13/2026,Amazon,Amazon: Gootus Bike Wall Mount Hanger - Horizontal Bi,AMAZON MKTPL*BP3YM9AE0  Amzn.com/billWA,Repairs & Maintenance,,-23.8,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/13/2026,Google Fiber,,GOOGLE *FIBER wv5H9S g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/12/2026,Amazon,Amazon: Fixwal Corner Floating Shelves for Wall Mount,AMAZON MKTPL*BP6FE0DX1  Amzn.com/billWA,Repairs & Maintenance,,-40.91,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1491,15 +1503,15 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 03/11/2026,Amazon,Amazon: Zevo Flying Insect Trap & 3 Refill Cartridges,AMAZON MKTPL*BD10X0PS2  Amzn.com/billWA,Repairs & Maintenance,,-28.1,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/09/2026,Amazon,Amazon: Holikme 50 Pieces 35 Feet Dryer Vent Cleaner ,AMAZON MKTPL*BE####KB0  Amzn.com/billWA,Repairs & Maintenance,,-30.84,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/09/2026,City of Austin,,City of Austin T Payments #### Web ID: ####,Utilities,,-201.4,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/08/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-64.24,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/08/2026,The Home Depot,,THE HOME DEPOT #### AUSTIN TX,Repairs & Maintenance,,-9.71,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/07/2026,U-Haul,,U-HAUL UNIVERSITY TX AUSTIN TX,Repairs & Maintenance,,-97.91,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/07/2026,U-Haul,,U-HAUL UNIVERSITY TX 800-789-#### TX,Repairs & Maintenance,,-10.77,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/08/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-64.24,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/08/2026,The Home Depot,,THE HOME DEPOT #### AUSTIN TX,Repairs & Maintenance,,-9.71,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/07/2026,U-Haul,,U-HAUL UNIVERSITY TX AUSTIN TX,Repairs & Maintenance,,-97.91,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/07/2026,U-Haul,,U-HAUL UNIVERSITY TX 800-789-#### TX,Repairs & Maintenance,,-10.77,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/06/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-232.94,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/06/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1536.24,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/06/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,1471.5,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/06/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,2065.5,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-03/05/2026,U-Haul,,U-HAULRAVENSCROFT MARKET 800-789-#### TX,Repairs & Maintenance,,-4.07,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+03/05/2026,U-Haul,,U-HAULRAVENSCROFT MARKET 800-789-#### TX,Repairs & Maintenance,,-4.07,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/03/2026,Rocket Mortgage,,Paid To - Rocket Mortgage Loan Chk ####,Mortgages & Loans,,-1176.9,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/03/2026,HOA – Bellows,,HOA dues,Admin & Other,HOA Dues,-49.5,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/02/2026,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1512,12 +1524,12 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 03/01/2026,Tenant (Homestead),Rent,AppFolio,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 03/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-02/25/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-231.45,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-02/24/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-40.31,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-02/24/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-10.8,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+02/25/2026,City of Austin,,Paid To - City of Austin T Payments Chk ####,Utilities,,-231.45,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+02/24/2026,ONE Gas,,Paid To - One Gas Texas PR Util Paymt Chk ####,Utilities,,-40.31,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+02/24/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-10.8,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/22/2026,Contractor 2,Flooring Replacement,AppFolio,Repairs & Maintenance,,-2452.5,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-02/21/2026,The Home Depot,,THE HOME DEPOT #### AUSTIN TX,Repairs & Maintenance,,-2.45,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-02/21/2026,U-Haul,,U-HAULRAVENSCROFT MARKET AUSTIN TX,Repairs & Maintenance,,-109.98,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+02/21/2026,The Home Depot,,THE HOME DEPOT #### AUSTIN TX,Repairs & Maintenance,,-2.45,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+02/21/2026,U-Haul,,U-HAULRAVENSCROFT MARKET AUSTIN TX,Repairs & Maintenance,,-109.98,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/19/2026,Amazon,Amazon: SOMWISE Window Privacy Film Home Room Bathroo,AMAZON MKTPL*B985K9EM2  Amzn.com/billWA,Repairs & Maintenance,,-7.58,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/18/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/18/2026,USAA,Monthly share of $879.35/yr policy,Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-73.28,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1527,7 +1539,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 02/16/2026,Amazon,Amazon: for Hunter Douglas Blinds Part 16.8 Volt Batt,AMAZON MKTPL*229XN06B3  Amzn.com/billWA,Repairs & Maintenance,,-17.31,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/16/2026,Amazon,Amazon: COVERCORNER Felt Furniture Sliders for Hardwo,AMAZON MKTPL*X83YG####  Amzn.com/billWA,Repairs & Maintenance,,-9.73,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/15/2026,Amazon,Amazon: for Hunter Douglas Blinds Part 16.8 Volt Batt,AMAZON MKTPL*0Z7DR0OG3  Amzn.com/billWA,Repairs & Maintenance,,-19.47,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-02/13/2026,Google Fiber,,Paid To - Google Services Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+02/13/2026,Google Fiber,,Paid To - Google Services Chk ####,Utilities,"Telephone, Cable & Internet",-72.16,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/13/2026,Google Fiber,,GOOGLE *FIBER WXCR2G g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/12/2026,Owner,Owner contribution from you,AppFolio,Income,Owner Contribution,-1863.24,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/11/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-190.31,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1548,15 +1560,15 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 02/01/2026,Tenant (Homestead),Rent,AppFolio,Income,Rents,1595,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 02/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-01/31/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-36.47,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-01/29/2026,Sherwin Williams,,SHERWIN-WILLIAMS####  Austin  TX,Repairs & Maintenance,,-13.81,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-01/27/2026,HECorp,,Paid To - Hecorp Inc Fee Travis Chk ####,Admin & Other,Fees,-1,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+01/31/2026,The Home Depot,,THE HOME DEPOT #####  AUSTIN  TX,Repairs & Maintenance,,-36.47,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+01/29/2026,Sherwin Williams,,SHERWIN-WILLIAMS####  Austin  TX,Repairs & Maintenance,,-13.81,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+01/27/2026,HECorp,,Paid To - Hecorp Inc Fee Travis Chk ####,Admin & Other,Fees,-1,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/27/2026,Amazon,Amazon: Kwikset 83262-001 SmartKey Re-keying Kit,Amazon.com*VJ6AZ0GI3  Amzn.com/billWA,Repairs & Maintenance,,-12.42,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/26/2026,Partner,"Venmo: ""Property Tax"" from Partner (reimbursement)",Deposit - ACH Paid From Venmo Cashout 01Afd5,Transfers,Reimbursement,800,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/26/2026,Travis County Tax,,Paid To - Travis County Ta Online Pmt Chk ####,Taxes,Property Taxes,-13218.1,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-01/26/2026,U-Haul,,U-HAULRAVENSCROFT MARKET AUSTIN TX,Repairs & Maintenance,,-89.24,,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+01/26/2026,U-Haul,,U-HAULRAVENSCROFT MARKET AUSTIN TX,Repairs & Maintenance,,-89.24,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/23/2026,Contractor 2,Replaced Shower Head,AppFolio,Repairs & Maintenance,,-80,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-01/21/2026,X-out Pest Services,,X-OUT PEST SERVICES  XOUTPEST.COM TX,Repairs & Maintenance,,-100.62,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+01/21/2026,X-out Pest Services,,X-OUT PEST SERVICES  XOUTPEST.COM TX,Repairs & Maintenance,,-100.62,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/20/2026,City of Austin,,City of Austin T Payments #### Web ID: ####,Utilities,,-184.87,Rental Portfolio,Tilley,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/16/2026,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-119.47,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/16/2026,USAA,"Monthly share of $1,066.89/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Rental Dwelling,-88.91,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1566,7 +1578,7 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 01/13/2026,Google Fiber,,GOOGLE *FIBER RT7M6W g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/12/2026,Amazon,Amazon: Caulking Tool 5 in 1 Silicone Caulking Grout ; Gorilla Waterproof Caulk & Seal Silicone Seal,AMAZON MKTPL*NK84Q5KM3  Amzn.com/billWA,Repairs & Maintenance,,-23.88,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/11/2026,Texas Gas Service,,I3P*TEXAS GAS SERVICE 800-700-#### OK,Utilities,,-153.22,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-01/09/2026,HOA – unassigned,,HOA dues,Admin & Other,HOA Dues,-1.99,,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+01/09/2026,HOA – unassigned,,HOA dues,Admin & Other,HOA Dues,-1.99,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/09/2026,HOA – Panther,,HOA dues,Admin & Other,HOA Dues,-75,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/09/2026,HOA – Halo,,HOA dues,Admin & Other,HOA Dues,-261.84,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/08/2026,Owner,Owner payment to you,AppFolio,Income,Owner Distribution,745,Rental Portfolio,Halo,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
@@ -1585,19 +1597,20 @@ date,name,notes,details,category,sub_category,amount,portfolio,property,unit,sou
 01/01/2026,Tenant (Panther),Pet rent,AppFolio,Income,Pet Fees,20,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 01/01/2026,Tenant (Panther),Rent,AppFolio,Income,Rents,2275,Rental Portfolio,Panther,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/24/2025,Amazon,"Amazon: 8 Pack Sanding Sponge, Sanding Blocks 60/80/1",AMAZON MKTPL*2K0BZ25A3  Amzn.com/billWA,Repairs & Maintenance,,-5.4,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/23/2025,The Home Depot,,THE HOME DEPOT ##### SUNSET VALLEY TX,Repairs & Maintenance,,126.01,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/23/2025,The Home Depot,,THE HOME DEPOT #### SUNSET VALLEY TX,Repairs & Maintenance,,-118.12,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/23/2025,The Home Depot,,THE HOME DEPOT ##### SUNSET VALLEY TX,Repairs & Maintenance,,-150,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/23/2025,The Home Depot,,THE HOME DEPOT #### SUNSET VALLEY TX,Repairs & Maintenance,,-391.2,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/22/2025,IKEA,,IKEA ROUND ROCK ROUND ROCK TX,Repairs & Maintenance,,-47.59,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/20/2025,The Home Depot,,THE HOME DEPOT #### BEE CAVE TX,Repairs & Maintenance,,-37.87,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/23/2025,The Home Depot,,THE HOME DEPOT ##### SUNSET VALLEY TX,Repairs & Maintenance,,126.01,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/23/2025,The Home Depot,,THE HOME DEPOT #### SUNSET VALLEY TX,Repairs & Maintenance,,-118.12,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/23/2025,The Home Depot,,THE HOME DEPOT ##### SUNSET VALLEY TX,Repairs & Maintenance,,-150,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/23/2025,The Home Depot,,THE HOME DEPOT #### SUNSET VALLEY TX,Repairs & Maintenance,,-391.2,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/22/2025,IKEA,,IKEA ROUND ROCK ROUND ROCK TX,Repairs & Maintenance,,-47.59,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/20/2025,The Home Depot,,THE HOME DEPOT #### BEE CAVE TX,Repairs & Maintenance,,-37.87,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/17/2025,Amazon,Amazon: Filterbuy 20x30x1 Air Filter MERV 8 Essential; Filterbuy 12x24x1 Air Filter MERV 8 Essential; Filterbuy 14x30x1 Air Filter MERV 8 Essential,AMAZON MKTPL*Q91XJ5CY3  Amzn.com/billWA,Repairs & Maintenance,,-127.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/16/2025,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-159.89,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/16/2025,USAA,"Monthly share of $1,802.22/yr policy",Paid To - USAA P&C Autopay Chk ####,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/13/2025,Google Fiber,,GOOGLE *FIBER 9DB52w g.co/helppay# CA,Utilities,"Telephone, Cable & Internet",-72.16,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/03/2025,Mr. Cooper,Estimated mortgage payment for 12/2025 (no bank record),Estimated,Mortgages & Loans,,-1253.74,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 12/02/2025,Pennymac,Estimated mortgage payment for 12/2025 (no bank record),Estimated,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
-12/01/2025,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+12/01/2025,First American Home Warranty,,FIRST AM HOME WARRANTY  800-####  CA,Insurance,,-95,,,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
+11/17/2025,USAA,"Estimated monthly share of $1,802.22/yr policy",Estimated,Insurance,Homeowners,-150.19,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/03/2025,Mr. Cooper,,Paid To - Nsm Dbamr.Cooper Nsm Dbamr Chk ####,Mortgages & Loans,,-1253.74,Rental Portfolio,Homestead,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 11/03/2025,Pennymac,,Paid To - Pennymac Cash Chk ####,Mortgages & Loans,,-3279.27,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
 10/16/2025,Pedernales Electric,,Paid To - Pedernales_elec Elec_bill Chk ####,Utilities,,-399.57,Bellows Roommates,Bellows,,GeneralLedgerForAllProperties20251001-20261130_deidentified.xlsx
