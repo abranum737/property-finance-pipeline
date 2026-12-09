@@ -1,0 +1,6 @@
+property_finance:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: property.duckdb
