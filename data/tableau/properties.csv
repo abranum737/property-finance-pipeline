@@ -1,0 +1,6 @@
+property,portfolio,property_type,management,mortgage_status,first_txn_date,first_rent_date,managed_since
+Bellows,Bellows Roommates,Single-family,Self-managed,Active,2022-01-04,2022-01-18,
+Halo,Rental Portfolio,Single-family,Property manager,Paid off,2022-04-02,2022-05-27,2022-06-01
+Homestead,Rental Portfolio,Single-family,Property manager,Active,2022-01-03,2022-02-17,2022-01-23
+Panther,Rental Portfolio,Single-family,Property manager,Paid off,2022-04-05,2023-05-12,2023-05-15
+Tilley,Rental Portfolio,Single-family,Self-managed,Active,2026-01-13,,
